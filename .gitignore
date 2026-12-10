@@ -1,0 +1,15 @@
+# local only
+_external_skills/
+info/
+shots/
+__pycache__/
+*.pyc
+
+# QA scripts (not part of the published site)
+scripts/check_*.py
+scripts/shots*.py
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
