@@ -5,9 +5,10 @@ shots/
 __pycache__/
 *.pyc
 
-# QA scripts (not part of the published site)
-scripts/check_*.py
-scripts/shots*.py
+# QA / scratch scripts; only the asset pipeline is published
+scripts/*.py
+!scripts/prepare_images.py
+!scripts/prepare_logo.py
 
 # OS junk
 Thumbs.db
