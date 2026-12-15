@@ -1055,42 +1055,11 @@ html:not(.js) .protocol__meter { display: none; }
   color: var(--wine);
 }
 
-.about__body p:not(.label):not(.about__role):not(.signature) {
+.about__body p:not(.label):not(.about__role) {
   max-width: 54ch;
   margin-top: 18px;
   color: var(--ink-soft);
   font-size: .98rem;
-}
-
-.about__list {
-  margin-top: 32px;
-  border-top: 1px solid var(--line-strong);
-}
-
-.about__list li {
-  display: flex;
-  align-items: baseline;
-  gap: 18px;
-  padding: 13px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: .9rem;
-  color: var(--ink);
-}
-
-.about__list span {
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: .14em;
-  color: var(--wine);
-}
-
-.signature {
-  margin-top: 34px;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 2.1rem;
-  line-height: 1;
-  color: var(--wine);
 }
 
 /* =========================================================
