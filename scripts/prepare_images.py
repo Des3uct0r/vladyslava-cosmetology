@@ -60,6 +60,6 @@ d.text((72, 222), "НОВАК", font=font("georgia.ttf", 62), fill=(251, 247, 24
 d.text((74, 330), "Букально-скульптурний масаж обличчя", font=font("georgia.ttf", 33), fill=(247, 242, 234))
 d.text((74, 392), "80 хвилин  ·  без ін'єкцій та апаратів", font=font("segoeui.ttf", 23), fill=(190, 166, 168))
 d.line((74, 452, 374, 452), fill=(10, 186, 181), width=2)
-d.text((74, 474), "2 000 ₴  ·  курс із 10 — 17 000 ₴", font=font("segoeui.ttf", 23), fill=(247, 242, 234))
+d.text((74, 474), "2 000 ₴  ·  курс із 10 - 17 000 ₴", font=font("segoeui.ttf", 23), fill=(247, 242, 234))
 og.save(os.path.join(OUT, "og.jpg"), "JPEG", quality=88)
 print("og done")
