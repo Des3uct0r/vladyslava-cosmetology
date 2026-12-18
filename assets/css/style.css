@@ -429,7 +429,7 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
-  opacity: .62;
+  opacity: .48;
 }
 .hero__watermark img {
   position: absolute;
@@ -439,7 +439,15 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   width: min(92%, 600px);
   height: auto;
   display: block;
-  filter: brightness(1.1) saturate(1);
+  filter: brightness(1.15) saturate(1);
+}
+.hero__panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: radial-gradient(ellipse 75% 62% at 36% 44%, rgba(90, 30, 62, .62) 0%, rgba(90, 30, 62, .22) 58%, rgba(90, 30, 62, 0) 100%);
+  pointer-events: none;
 }
 
 .hero__grid {
@@ -491,6 +499,7 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   line-height: .96;
   letter-spacing: -.038em;
   color: var(--cream);
+  text-shadow: 0 2px 28px rgba(40, 10, 24, .35);
 }
 
 .hero__title em { font-style: italic; color: var(--tiffany); }
