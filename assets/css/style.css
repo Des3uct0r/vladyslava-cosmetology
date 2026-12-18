@@ -429,7 +429,7 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
-  opacity: .32;
+  opacity: .52;
 }
 .hero__watermark img {
   position: absolute;
@@ -439,7 +439,7 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   width: min(92%, 600px);
   height: auto;
   display: block;
-  filter: brightness(1.5) saturate(.95);
+  filter: brightness(1.05) saturate(1);
 }
 
 .hero__grid {
