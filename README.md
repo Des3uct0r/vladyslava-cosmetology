@@ -3,7 +3,7 @@
 Односторінковий сайт для косметології та букально-скульптурного масажу
 обличчя у Львові. HTML + CSS + JavaScript без збірки, готовий до GitHub Pages.
 
-**Живий сайт:** <https://des3uct0r.github.io/vladyslava-cosmetology/>
+**Живий сайт:** <https://vladyslavanovak.lviv.ua/>
 
 ## Запуск локально
 
@@ -49,7 +49,7 @@ robots.txt · sitemap.xml    індексація
 | Телефон | `index.html` (`tel:` ×2), JSON-LD | `+380 67 251 77 75` |
 | Точна адреса | `index.html` | «Львів, центр», адреса після підтвердження |
 | Мапа | `index.html` (`iframe src`, посилання) | пошук «Львів, центр» |
-| Домен | `canonical`, `og:url`, `og:image`, JSON-LD, `robots.txt`, `sitemap.xml` | `https://des3uct0r.github.io/vladyslava-cosmetology/` |
+| Домен | `canonical`, `og:url`, `og:image`, JSON-LD, `robots.txt`, `sitemap.xml` | `https://vladyslavanovak.lviv.ua/` |
 
 Instagram уже вказано реальний: `@vladyslava.face.therapist`.
 
