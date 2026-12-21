@@ -5,6 +5,13 @@ shots/
 __pycache__/
 *.pyc
 
+# secrets and local tooling: must never be published
+config.json
+bot.py
+start-bot.bat
+index.html.restored
+backup-pre-dec15/
+
 # QA / scratch scripts; only the asset pipeline is published
 scripts/*.py
 !scripts/prepare_images.py
