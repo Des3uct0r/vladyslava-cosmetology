@@ -66,6 +66,10 @@
       { rootMargin: "0px 0px -6% 0px", threshold: 0.06 }
     );
     revealItems.forEach(function (item) { io.observe(item); });
+    // safety: never leave content hidden for crawlers or if the observer never fires
+    window.setTimeout(function () {
+      revealItems.forEach(function (item) { item.classList.add("is-in"); });
+    }, 4000);
   } else {
     revealItems.forEach(function (item) { item.classList.add("is-in"); });
   }
