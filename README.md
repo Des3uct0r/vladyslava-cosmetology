@@ -19,9 +19,10 @@ python -m http.server 8000
 
 1. Завантажте вміст папки в гілку `main` (`index.html` має бути в корені).
 2. **Settings → Pages → Source: Deploy from a branch → main → / (root)**.
-3. Зачекайте 1–2 хвилини. Адреса: `https://<username>.github.io/<repo>/`.
+3. Зачекайте 1–2 хвилини. Сайт відкривається на кастомному домені
+   `https://vladyslavanovak.lviv.ua/` (файл `CNAME`).
 
-`.nojekyll` уже додано.
+`.nojekyll` уже додано. `google1a1ba6aebea37dc9.html` - підтвердження Google Search Console, його видаляти не можна.
 
 ## Структура
 
@@ -42,16 +43,16 @@ robots.txt · sitemap.xml    індексація
 [@vladyslava.face.therapist](https://www.instagram.com/vladyslava.face.therapist/).
 Телефон і графік продубльовані в контактах і підвалі.
 
-## Що замінити перед публікацією
+## Контактні дані та домен
 
 | Що | Де | Зараз |
 |---|---|---|
 | Телефон | `index.html` (`tel:` ×2), JSON-LD | `+380 67 251 77 75` |
-| Точна адреса | `index.html` | «Львів, центр», адреса після підтвердження |
-| Мапа | `index.html` (`iframe src`, посилання) | пошук «Львів, центр» |
-| Домен | `canonical`, `og:url`, `og:image`, JSON-LD, `robots.txt`, `sitemap.xml` | `https://vladyslavanovak.lviv.ua/` |
+| Адреса | `index.html` (контакти, мапа, JSON-LD) | вул. Генерала Тарнавського 74а, Львів (79017) |
+| Мапа | `index.html` (`iframe src`, посилання) | вул. Генерала Тарнавського 74а |
+| Домен | `canonical`, `og:url`, `og:image`, JSON-LD, `robots.txt`, `sitemap.xml`, `CNAME` | `https://vladyslavanovak.lviv.ua/` |
 
-Instagram уже вказано реальний: `@vladyslava.face.therapist`.
+Instagram: `@vladyslava.face.therapist`.
 
 ## Контент, фото, логотип
 
@@ -63,8 +64,8 @@ Instagram уже вказано реальний: `@vladyslava.face.therapist`.
 
 ## Дизайн і технічні рішення
 
-- Палітра: тіффані `#0ABAB5` (акцент), бордо `#6D1B34` і темне бордо
-  `#2B0D17` (основа темних секцій), теплий папір `#F7F2EA`.
+- Палітра: тіффані `#A4E5E0` (акцент), винний `#a34f78` і глибокий винний
+  `#5a1e3e` (основа темних секцій), теплий папір `#F7F2EA`.
 - Типографіка: Playfair Display (заголовки) + Inter (текст).
 - Темний hero на всю ширину, редакційна сітка секцій, чергування світлих
   і темних блоків.
@@ -72,8 +73,10 @@ Instagram уже вказано реальний: `@vladyslava.face.therapist`.
   `requestAnimationFrame`-цикл без бібліотек.
 - Доступність: skip-link, семантичні заголовки, `aria-*`, видимий фокус,
   контраст AA, тап-зони 44 px+, `prefers-reduced-motion`, робота без JS.
-- SEO: `title`/`description`, Open Graph, JSON-LD `BeautySalon`, `lang="uk"`,
-  alt-тексти, lazy-loading.
+- SEO: `title`/`description`, `robots` (`index, follow`), Open Graph і Twitter,
+  `canonical`, `hreflang`, гео-мета, JSON-LD `@graph` (`BeautySalon` з адресою,
+  координатами й каталогом послуг, `Person`, `WebSite`, `FAQPage`), `lang="uk"`,
+  alt-тексти, lazy-loading, `sitemap.xml`, `robots.txt`.
 
 Скіли, використані під час роботи: `ui-ux-pro-max` (дизайн-система,
 типографіка, чекліст), `scrolltide-ai-studio` (принципи scroll-driven сцени
